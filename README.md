@@ -13,6 +13,10 @@
 
 </div>
 
+<p align="center">
+  <img src="assets/bjj-coder.svg" width="480" alt="A cute programmer in a jiu-jitsu gi pointing at Rust code, with Ferris the crab" />
+</p>
+
 ### 🐾 `whoami`
 
 ```rust
@@ -22,6 +26,7 @@ struct Engineer {
     background: "MS in Statistics",
     community:  "Snowflake Data Superhero ❄️",
     mascot:     "🦀 Ferris",
+    off_screen: "Brazilian jiu-jitsu 🥋",
     builds:     ["AI agents", "RAG pipelines", "Ontologies & knowledge graphs", "Document AI", "LLM fine-tuning"],
     principle:  "Every answer comes with its evidence, assumptions, and limits.",
     next:       "AI agents for healthcare and biotech 🧬",

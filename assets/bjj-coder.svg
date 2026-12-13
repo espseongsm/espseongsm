@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="A cute programmer in a jiu-jitsu gi next to a code window and Ferris the crab">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE3F3"/>
+      <stop offset="0.5" stop-color="#EDE6FF"/>
+      <stop offset="1" stop-color="#DDFBF3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="480" height="320" rx="28" fill="url(#bg)"/>
+
+  <!-- sparkles -->
+  <g fill="#FFB6E1">
+    <path d="M60 60 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#B3A3FF">
+    <path d="M430 255 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#7FE0C8">
+    <path d="M235 40 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3z">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- tatami mat -->
+  <rect x="40" y="282" width="400" height="18" rx="9" fill="#C8B6FF" opacity="0.55"/>
+
+  <!-- speech bubble -->
+  <g>
+    <rect x="88" y="18" width="78" height="32" rx="16" fill="#FFFFFF" stroke="#4B3F72" stroke-width="2"/>
+    <path d="M118 50 l8 10 l4 -10z" fill="#FFFFFF" stroke="#4B3F72" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="119" y="47" width="10" height="4" fill="#FFFFFF"/>
+    <text x="127" y="40" text-anchor="middle" font-family="Fira Code, Menlo, monospace" font-size="15" font-weight="700" fill="#FF7EC8">OSS!</text>
+  </g>
+
+  <!-- ===== character ===== -->
+  <g stroke="#4B3F72" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs (gi pants) -->
+    <rect x="146" y="226" width="22" height="52" rx="8" fill="#FFFFFF"/>
+    <rect x="174" y="226" width="22" height="52" rx="8" fill="#FFFFFF"/>
+    <!-- feet -->
+    <ellipse cx="154" cy="281" rx="13" ry="6" fill="#FFE0C7"/>
+    <ellipse cx="189" cy="281" rx="13" ry="6" fill="#FFE0C7"/>
+
+    <!-- left arm (down, fist) -->
+    <path d="M140 158 q-22 28 -16 58" fill="none" stroke-width="16" stroke="#4B3F72"/>
+    <path d="M140 158 q-22 28 -16 58" fill="none" stroke-width="11" stroke="#FFFFFF"/>
+    <circle cx="124" cy="220" r="9" fill="#FFE0C7"/>
+
+    <!-- right arm (raised, pointing at the code) -->
+    <path d="M202 158 q26 -6 40 -30" fill="none" stroke-width="16" stroke="#4B3F72"/>
+    <path d="M202 158 q26 -6 40 -30" fill="none" stroke-width="11" stroke="#FFFFFF"/>
+    <circle cx="245" cy="123" r="9" fill="#FFE0C7"/>
+
+    <!-- gi jacket -->
+    <path d="M140 150 q31 -12 62 0 l6 80 q-37 8 -74 0z" fill="#FFFFFF"/>
+    <!-- lapels -->
+    <path d="M158 147 l26 66" fill="none"/>
+    <path d="M184 147 l-18 44" fill="none"/>
+    <path d="M161 150 l22 54" fill="none" stroke="#D9D0F5" stroke-width="5"/>
+
+    <!-- belt -->
+    <rect x="136" y="208" width="70" height="12" rx="4" fill="#3B6FD8"/>
+    <rect x="164" y="205" width="14" height="17" rx="4" fill="#3B6FD8"/>
+    <path d="M168 221 l-8 18" fill="none" stroke="#3B6FD8" stroke-width="6"/>
+    <path d="M176 221 l9 17" fill="none" stroke="#3B6FD8" stroke-width="6"/>
+    <rect x="193" y="208" width="9" height="12" fill="#1E1E2E" stroke="none"/>
+
+    <!-- neck + head -->
+    <rect x="163" y="132" width="16" height="16" rx="5" fill="#FFE0C7"/>
+    <circle cx="171" cy="100" r="38" fill="#FFE0C7"/>
+    <!-- hair -->
+    <path d="M133 98 q-2 -42 38 -42 q42 0 38 42 q-10 -20 -26 -22 q-6 10 -20 10 q-14 0 -30 12z" fill="#3B2F45"/>
+  </g>
+
+  <!-- face -->
+  <g>
+    <ellipse cx="158" cy="104" rx="4" ry="5" fill="#3B2F45">
+      <animate attributeName="ry" values="5;5;0.6;5;5" keyTimes="0;0.9;0.93;0.96;1" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="185" cy="104" rx="4" ry="5" fill="#3B2F45">
+      <animate attributeName="ry" values="5;5;0.6;5;5" keyTimes="0;0.9;0.93;0.96;1" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="149" cy="116" rx="7" ry="4" fill="#FFB6C8" opacity="0.8"/>
+    <ellipse cx="194" cy="116" rx="7" ry="4" fill="#FFB6C8" opacity="0.8"/>
+    <path d="M164 118 q7 7 14 0" fill="none" stroke="#3B2F45" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- ===== code window ===== -->
+  <g>
+    <rect x="262" y="70" width="190" height="138" rx="14" fill="#2D2A4A" stroke="#4B3F72" stroke-width="2.5"/>
+    <circle cx="280" cy="86" r="5" fill="#FF9ED8"/>
+    <circle cx="296" cy="86" r="5" fill="#C8B6FF"/>
+    <circle cx="312" cy="86" r="5" fill="#A0F0E0"/>
+    <g font-family="Fira Code, Menlo, monospace" font-size="12.5" xml:space="preserve">
+      <text x="276" y="114"><tspan fill="#FF9ED8">fn</tspan><tspan fill="#A0F0E0"> main</tspan><tspan fill="#E6E1FF">() {</tspan></text>
+      <text x="276" y="134"><tspan fill="#E6E1FF">  me.</tspan><tspan fill="#A0F0E0">code</tspan><tspan fill="#E6E1FF">();</tspan></text>
+      <text x="276" y="154"><tspan fill="#E6E1FF">  me.</tspan><tspan fill="#A0F0E0">roll</tspan><tspan fill="#E6E1FF">();</tspan></text>
+      <text x="276" y="174"><tspan fill="#8F86B8">  // repeat ∞</tspan></text>
+      <text x="276" y="194"><tspan fill="#E6E1FF">}</tspan></text>
+    </g>
+    <rect x="290" y="184" width="8" height="13" fill="#FF7EC8">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- ===== Ferris the crab ===== -->
+  <g transform="translate(330 250)">
+    <animateTransform attributeName="transform" type="translate" values="330 250;346 250;330 250" dur="3s" repeatCount="indefinite"/>
+    <g stroke="#4B3F72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-22 14 l-8 10 M-12 18 l-4 10 M12 18 l4 10 M22 14 l8 10" fill="none"/>
+      <path d="M-26 -2 q-14 -6 -12 -18 q8 2 10 10" fill="#FF9E7A"/>
+      <path d="M26 -2 q14 -6 12 -18 q-8 2 -10 10" fill="#FF9E7A"/>
+      <ellipse cx="0" cy="6" rx="28" ry="16" fill="#FF9E7A"/>
+      <path d="M-7 -8 l-2 -10 M7 -8 l2 -10" fill="none"/>
+      <circle cx="-9" cy="-20" r="4" fill="#FFFFFF"/>
+      <circle cx="9" cy="-20" r="4" fill="#FFFFFF"/>
+    </g>
+    <circle cx="-9" cy="-20" r="1.8" fill="#2D2A4A"/>
+    <circle cx="9" cy="-20" r="1.8" fill="#2D2A4A"/>
+    <path d="M-5 8 q5 5 10 0" fill="none" stroke="#4B3F72" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
