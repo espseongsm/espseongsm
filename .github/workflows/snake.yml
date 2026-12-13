@@ -23,6 +23,7 @@ jobs:
 
       - name: Add month labels
         run: |
+          sudo chown -R "$(id -u):$(id -g)" dist # snk writes the files as root
           python3 .github/scripts/add_month_labels.py dist/github-contribution-grid-snake.svg "#57606a"
           python3 .github/scripts/add_month_labels.py dist/github-contribution-grid-snake-dark.svg "#8F86B8"
 
