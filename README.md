@@ -14,7 +14,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/bjj-coder.svg" width="480" alt="A cute brown-belt programmer in a jiu-jitsu gi pointing at Rust code, with Ferris the crab" />
+  <img src="assets/bjj-coder-brown-belt.svg" width="480" alt="A cute brown-belt programmer in a jiu-jitsu gi pointing at Rust code, with Ferris the crab" />
 </p>
 
 ### 🐾 `whoami`
